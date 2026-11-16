@@ -74,10 +74,19 @@ Built for research purposes, this project explores dialect-sensitive Automatic S
 Based on the project's architecture, the repository is organized into the following key modules:
 
 ```text
-└── Models_Transcribe/   
-    ├── API/                        # Core backend API services and server deployment configurations sent to Google Cloud (GDC) along with the model architecture
-    ├── Dataset/                    # Specialized dialect audio datasets
-    └── NoteBook/                   # Jupyter Notebooks used for model training, evaluation, and inference testing
+├── API/                            # Core backend API services and server deployment configurations sent to Google Cloud (GDC) along with the model architecture
+│   ├── Kedah/
+│   ├── Kelantan/
+│   └── readme.txt
+├── Dataset/                        # Specialized dialect audio datasets
+│   ├── Kedah/
+│   └── Kelantan/
+├── NoteBook/                       # Jupyter Notebooks used for model training, evaluation, and inference testing
+│   ├── Evaluation.ipynb
+│   ├── Inference.ipynb
+│   └── Train.ipynb
+├── .requirements.txt
+└── README.md
 ```
 
 ## 📦 Deliverables & Testing
