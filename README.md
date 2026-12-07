@@ -6,7 +6,7 @@ Built for research purposes, this project explores dialect-sensitive Automatic S
 
 ---
 
-![LingoMalay Preview](https://raw.githubusercontent.com/Ditto226/LingoMalay/LingoMalay.gif)
+![LingoMalay Preview](https://raw.githubusercontent.com/Ditto226/LingoMalay/main/LingoMalay.gif)
 
 ---
 
